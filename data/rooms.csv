@@ -1,0 +1,9 @@
+category,room_name,description,price_per_night,capacity,size_sqft,badge,image
+Suite,The Charleston Suite,Panoramic harbor view with private balcony and clawfoot tub,450,2,850,Signature,charleston-suite.jpg
+Suite,The Garden Suite,Ground floor suite with private garden terrace,380,2,720,,garden-suite.jpg
+Deluxe,The Magnolia Room,King bed with restored fireplace and bay window,280,2,550,Most Popular,magnolia-room.jpg
+Deluxe,The Azalea Room,Queen bed with courtyard view and reading nook,240,2,480,,azalea-room.jpg
+Deluxe,The Palmetto Room,King bed with rooftop access and city view,300,2,520,New,palmetto-room.jpg
+Standard,The Jasmine Room,Cozy queen room with garden view,180,2,380,,jasmine-room.jpg
+Standard,The Ivy Room,Twin beds with courtyard view,160,2,350,,ivy-room.jpg
+Standard,The Wisteria Room,Queen bed with street view and writing desk,190,2,400,,wisteria-room.jpg

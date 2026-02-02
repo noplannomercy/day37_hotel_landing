@@ -1,68 +1,71 @@
-# SRS: 한식 다이닝 웹사이트 - "소반 (Soban)"
+# SRS: Boutique Hotel Website - "The Linden"
 
-## 개요
+## Overview
 
-한식 다이닝 레스토랑 "소반(Soban)"의 웹사이트를 제작한다.
-소반은 서울 성수동에 위치한 모던 한식 다이닝 레스토랑으로, 전통 한식을 코스 요리로 재해석한 파인다이닝 컨셉이다.
-셰프 이도현이 2019년에 오픈했으며, 제철 식재료를 활용한 시즌 메뉴와 한국 전통주 페어링이 특징이다.
-
----
-
-## 페이지 구성 (3페이지)
-
-### 1. 홈페이지
-
-- 히어로 섹션: 배경 이미지 + 레스토랑 소개 문구
-- 시그니처 메뉴 하이라이트 (인기 메뉴 3~4개)
-- 다가오는 이벤트 섹션 (매주 금요일 전통주 테이스팅, 매월 첫째 토요일 셰프스 테이블)
-- 예약 버튼 → 클릭 시 모달
-  - 이름
-  - 인원수
-  - 날짜 및 시간
-
-### 2. 메뉴 페이지
-
-- CSV 파일의 메뉴 항목 전체 표시
-- 메뉴를 넘기는 듯한 느낌의 페이지네이션 UI
-- 카테고리별 구분 (전채, 메인, 찜/탕, 디저트, 전통주)
-- 각 메뉴 항목: 이미지 + 이름 + 설명 + 가격 + 뱃지(시그니처/셰프 추천/시즌 한정)
-
-### 3. About 페이지
-
-- 셰프 이도현 스토리
-- 레스토랑 철학 ("제철의 맛을 담다")
-- 2019년 오픈 이후의 여정
-- 레스토랑 내부 이미지
+A website for "The Linden", a boutique hotel located in Charleston, South Carolina.
+The Linden is a 24-room luxury boutique hotel housed in a restored 1890s mansion,
+blending Southern charm with contemporary design. Known for its curated art collection,
+rooftop bar, and personalized concierge service. Opened in 2021 by hospitality duo
+James & Clara Mitchell.
 
 ---
 
-## 이미지
+## Pages (3 pages)
 
-모든 이미지는 Pexels 등 스톡 이미지 사이트에서 가져온다.
-홈페이지, 이벤트, 메뉴, About 페이지 모두 포함.
+### 1. Home
+
+- Hero section: full background image + hotel tagline
+- Room highlights (3 signature rooms with image, name, brief description, price per night)
+- Experience section (rooftop bar, curated art tours, private dining)
+- Guest reviews / rating display
+- Booking CTA → click opens modal
+  - Name
+  - Check-in date
+  - Check-out date
+  - Number of guests
+  - Room preference (dropdown)
+
+### 2. Rooms
+
+- All rooms displayed from CSV data
+- Category filter (Suite, Deluxe, Standard)
+- Each room card: image + room name + description + price per night + badge (Signature / Most Popular / New)
+- Grid layout with pagination
+
+### 3. About
+
+- The story of James & Clara Mitchell
+- Hotel philosophy ("Where history meets modern comfort")
+- The 1890s mansion restoration journey
+- Interior / exterior gallery images
 
 ---
 
-## 디자인 방향
+## Images
 
-docs/design/references/ 에 수집한 레퍼런스 이미지를 참조.
-frontend-design 스킬을 활용하여 디자인 시스템을 생성한 뒤 구현에 반영.
+All images sourced from Pexels or similar stock image sites.
+Search terms: boutique hotel, luxury hotel room, hotel lobby, rooftop bar, Charleston architecture.
 
 ---
 
-## 메뉴 데이터 (CSV)
+## Design Direction
 
-별도 CSV 파일로 제공. 아래는 예시 구조:
+Reference images collected in docs/design/references/.
+Use frontend-design skill to generate design system before implementation.
 
-| category | item_name | description | price | badge |
-|----------|-----------|-------------|-------|-------|
-| 전채 | 계절 나물 무침 | 제철 나물 5종, 참기름과 깨소금 | 18000 | 시그니처 |
-| 전채 | 한우 육회 | 1++ 한우 육회, 배, 잣, 참기름 | 32000 | 셰프 추천 |
-| 메인 | 갈비찜 | 한우 갈비찜, 은행, 밤, 대추 | 58000 | 시그니처 |
-| 메인 | 불고기 전골 | 한우 불고기, 버섯, 두부, 채소 | 45000 | |
-| 찜/탕 | 된장찌개 | 직접 담근 된장, 두부, 호박 | 15000 | |
-| 찜/탕 | 해물탕 | 새우, 꽃게, 조개, 미나리 | 52000 | 셰프 추천 |
-| 디저트 | 인절미 아이스크림 | 인절미, 콩고물, 꿀 | 12000 | |
-| 디저트 | 수정과 | 전통 수정과, 잣 | 8000 | |
-| 전통주 | 막걸리 (서울) | 느린마을 막걸리, 750ml | 25000 | |
-| 전통주 | 백세주 | 백세주, 300ml | 18000 | |
+---
+
+## Room Data (CSV)
+
+Separate CSV file provided. Structure:
+
+| category | room_name | description | price_per_night | capacity | size_sqft | badge |
+|----------|-----------|-------------|-----------------|----------|-----------|-------|
+| Suite | The Charleston Suite | Panoramic harbor view with private balcony and clawfoot tub | 450 | 2 | 850 | Signature |
+| Suite | The Garden Suite | Ground floor suite with private garden terrace | 380 | 2 | 720 | |
+| Deluxe | The Magnolia Room | King bed with restored fireplace and bay window | 280 | 2 | 550 | Most Popular |
+| Deluxe | The Azalea Room | Queen bed with courtyard view and reading nook | 240 | 2 | 480 | |
+| Deluxe | The Palmetto Room | King bed with rooftop access and city view | 300 | 2 | 520 | New |
+| Standard | The Jasmine Room | Cozy queen room with garden view | 180 | 2 | 380 | |
+| Standard | The Ivy Room | Twin beds with courtyard view | 160 | 2 | 350 | |
+| Standard | The Wisteria Room | Queen bed with street view and writing desk | 190 | 2 | 400 | |
